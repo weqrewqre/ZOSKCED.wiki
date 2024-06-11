@@ -1,0 +1,1 @@
+ZOSKCED:The cold winter is coming, but the lovely chicks are never afraid of the cold! This is the picture of the stickers related to them. Use their loveliness and bravery to convey the warmth between friends!
